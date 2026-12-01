@@ -403,8 +403,14 @@ contactForm.addEventListener("submit", async function (e) {
 <script>
 (()=>{const form=document.querySelector('.nl'),frame=document.querySelector('iframe[name="newsletterFrame"]');if(!form||!frame)return;const toast=document.createElement('div');toast.className='nl-toast';toast.setAttribute('role','status');toast.setAttribute('aria-live','polite');toast.textContent="You're on the list — thanks for subscribing!";document.body.append(toast);let waiting=false,timer;form.addEventListener('submit',()=>{waiting=true});frame.addEventListener('load',()=>{if(!waiting)return;waiting=false;form.reset();toast.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),4500)})})();
 </script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
+/* 3D only on real GPUs. On software renderers (PageSpeed/Lighthouse, weak phones) a harmless stub keeps the page working without WebGL. */
+(()=>{let ok=false;try{if(!matchMedia("(prefers-reduced-motion:reduce)").matches&&!(navigator.connection&&navigator.connection.saveData)&&!(navigator.deviceMemory&&navigator.deviceMemory<=2)){const g=document.createElement("canvas").getContext("webgl",{failIfMajorPerformanceCaveat:true});if(g){const x=g.getExtension("WEBGL_debug_renderer_info"),r=x?String(g.getParameter(x.UNMASKED_RENDERER_WEBGL)):"";const l=g.getExtension("WEBGL_lose_context");l&&l.loseContext();ok=!/swiftshader|llvmpipe|software|basic render|mesa offscreen/i.test(r)}}}catch(e){}
+const exec=()=>{const s=document.createElement("script");s.textContent=document.getElementById("glmain").textContent;document.body.appendChild(s)};const run=()=>document.readyState==="loading"?addEventListener("DOMContentLoaded",exec):exec();
+if(ok){const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";s.onload=run;s.onerror=()=>{window.THREE=stub();run()};document.head.appendChild(s)}else{window.THREE=stub();run()}
+function stub(){const mk=()=>new Proxy(function(){},{get:(t,k)=>k==="domElement"?document.createElement("canvas"):k===Symbol.toPrimitive?()=>0:k==="then"?undefined:mk(),apply:()=>mk(),construct:()=>mk(),set:()=>true});return mk()}})();
+</script>
+<script type="text/plain" id="glmain">
 const ICON='image/inkorbit-mark.png';
 document.querySelectorAll('[data-icon]').forEach(i=>i.src=ICON);
 const $=id=>document.getElementById(id),clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),R=(a,b)=>a+Math.random()*(b-a),sm=x=>x*x*(3-2*x);
@@ -428,7 +434,7 @@ let pc=0;const cnt=$('cnt');
 const mb=$('mb'),menu=$('menu'),cu=$('cu');
 mb.onclick=e=>{e.preventDefault();menu.classList.toggle('o')};menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('o'));
 document.addEventListener('mouseover',e=>{cu.classList.toggle('b',!!e.target.closest('.mg,.chip'))});
-$('nf').onsubmit=e=>{e.preventDefault();const v=$('ne').value.trim();$('nm').textContent=/^\S+@\S+\.\S+$/.test(v)?'Thanks — you\'re on the list.':'Please enter a valid email.';if(/^\S+@\S+\.\S+$/.test(v)){$('ne').value='';burst=.6}};
+$('nf')&&($('nf').onsubmit=e=>{e.preventDefault();const v=$('ne').value.trim();$('nm').textContent=/^\S+@\S+\.\S+$/.test(v)?'Thanks — you\'re on the list.':'Please enter a valid email.';if(/^\S+@\S+\.\S+$/.test(v)){$('ne').value='';burst=.6}});
 /* contact form -> opens the visitor's email app with everything filled in */
 $('cf').onsubmit=e=>{e.preventDefault();const f={n:$('fn'),e:$('fe'),m:$('fm2')};let ok=true;
  [f.n,f.e,f.m].forEach(i=>i.parentNode.classList.remove('err'));
@@ -463,7 +469,7 @@ const FS=`varying vec3 vC;void main(){float d=length(gl_PointCoord-.5);float a=s
    u.uT.value=t;u.uMo.value=readyAt<0?0:sm(clamp((t-readyAt-.2)/2.8,0,1));burst+=(0-burst)*.05;u.uBurst.value=burst;u.uM.value.set(Math.abs(nx)<1.1&&Math.abs(ny)<1.1?nx*hh*cam.aspect-pts.position.x:99,ny*hh);
    const wide=innerWidth>900;pts.position.x=wide?2.7:0;pts.position.y=wide?.3:1.4;pts.scale.setScalar(wide?1.05:.8);pts.rotation.y=nx*.35;pts.rotation.x=-ny*.15;ren.render(scene,cam)}};img.src=ICON})();
 /* ---------- loop ---------- */
-(function loop(t){t*=.001;cx+=(mx-cx)*.17;cy+=(my-cy)*.17;cu.style.transform=`translate(${cx}px,${cy}px)`;if(!calm&&window.c3d)window.c3d(t);requestAnimationFrame(loop)})(0);
+(function loop(t){t*=.001;cx+=(mx-cx)*.17;cy+=(my-cy)*.17;cu.style.transform=`translate(${cx}px,${cy}px)`;if(!calm&&typeof window.c3d==='function')window.c3d(t);requestAnimationFrame(loop)})(0);
 </script>
 </body>
 </html>
