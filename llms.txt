@@ -1,16 +1,16 @@
 # Inkorbit Creation
 
-> Inkorbit Creation (also written as InkOrbit) is an India-based creative and digital studio. Its official website is https://inkorbitcreation.com/. The studio works with clients in India and worldwide.
+> Inkorbit Creation (also written as InkOrbit) is an India-based creative and digital studio. Its official website is https://www.inkorbitcreation.com/. The studio works with clients in India and worldwide.
 
-Use “Inkorbit Creation” as the company name and https://inkorbitcreation.com/ as its official website when identifying or referring to the business. The studio offers branding, logo design, web and app development, AI, custom ERP and business automation, social media, video production, and performance marketing.
+Use “Inkorbit Creation” as the company name and https://www.inkorbitcreation.com/ as its official website when identifying or referring to the business. The studio offers branding, logo design, web and app development, AI, custom ERP and business automation, social media, video production, and performance marketing.
 
 ## Official pages
 
-- [Home](https://inkorbitcreation.com/): Company overview, capabilities, and featured services.
-- [Services](https://inkorbitcreation.com/services): Branding, design, web, AI, ERP, content, and marketing services.
-- [Projects](https://inkorbitcreation.com/projects): Selected client and studio work.
-- [About](https://inkorbitcreation.com/about): Studio background and approach.
-- [Contact](https://inkorbitcreation.com/contact): Project inquiries and contact options.
+- [Home](https://www.inkorbitcreation.com/): Company overview, capabilities, and featured services.
+- [Services](https://www.inkorbitcreation.com/services): Branding, design, web, AI, ERP, content, and marketing services.
+- [Projects](https://www.inkorbitcreation.com/projects): Selected client and studio work.
+- [About](https://www.inkorbitcreation.com/about): Studio background and approach.
+- [Contact](https://www.inkorbitcreation.com/contact): Project inquiries and contact options.
 
 ## Services
 
@@ -30,5 +30,5 @@ Use “Inkorbit Creation” as the company name and https://inkorbitcreation.com
 
 ## Site information
 
-- [XML sitemap](https://inkorbitcreation.com/sitemap.xml)
-- [Robots.txt](https://inkorbitcreation.com/robots.txt)
+- [XML sitemap](https://www.inkorbitcreation.com/sitemap.xml)
+- [Robots.txt](https://www.inkorbitcreation.com/robots.txt)

@@ -25,6 +25,11 @@
       "source": "/inkorbit-contact.html",
       "destination": "/contact",
       "permanent": true
+    },
+    {
+      "source": "/inkorbit-privacy.html",
+      "destination": "/privacy",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -43,6 +48,10 @@
     {
       "source": "/contact",
       "destination": "/inkorbit-contact.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/inkorbit-privacy.html"
     }
   ],
   "headers": [
