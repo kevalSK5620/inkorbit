@@ -59,8 +59,8 @@ h1,h2,h3,p{margin:0}
 #cnt{font-size:clamp(90px,16vw,230px);font-weight:300;line-height:.8;letter-spacing:-.04em}
 body.ready #ld{transform:translateY(-101%)}
 header.top{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:20px 32px}
-.brand{display:flex;align-items:center;gap:10px}
-.brand img{display:block;width:auto;height:36px;max-width:min(45vw,260px);object-fit:contain}
+.brand{display:inline-flex;align-items:center;flex:none;width:max-content;height:36px}
+.brand img{display:block;width:auto;height:36px;max-width:min(45vw,260px);object-fit:contain;object-position:left center}
 .hr{display:flex;gap:8px;align-items:center}
 
 .top .pill{padding:11px 20px}
@@ -152,7 +152,8 @@ main{position:relative;z-index:2}
 .nl button:hover{background:var(--grad)}
 #nm{margin-top:12px;color:var(--cyan);min-height:16px}
 .fb{display:flex;justify-content:space-between;align-items:center;margin-top:70px;color:var(--mut);font-size:12px}
-.fb img{height:34px}
+.fb img{display:block;width:auto;height:34px;max-width:180px;object-fit:contain;object-position:left center}
+.fb a{border-bottom:1px solid #ffffff40;transition:color .3s}.fb a:hover{color:var(--pink)}
 @keyframes spin{to{transform:rotate(360deg)}}@keyframes flow{to{background-position:200% 0}}
 @media(max-width:900px){.fs{grid-template-columns:1fr}.two{grid-template-columns:1fr}.fg{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .scr{display:none}.rr{grid-template-columns:50px 1fr 44px}}
 @media(max-width:760px){.wrap{padding:0 18px}.ft .wrap{padding:0 18px}header.top,#ld{padding-left:18px;padding-right:18px}.hr .hide{display:none}.fg{grid-template-columns:1fr}.news h2{font-size:clamp(24px,6vw,32px)}.fb{margin-top:48px;gap:20px}}
@@ -396,7 +397,7 @@ contactForm.addEventListener("submit", async function (e) {
   name="newsletterFrame"
   style="display:none;"
 ></iframe> </div>
-  <div class="fb"><img src="image/inkorbit-logo.png" alt="Inkorbit Creation logo" loading="lazy"><span>© 2026 Inkorbit Creation</span></div>
+  <div class="fb"><img src="image/inkorbit-logo.png" alt="Inkorbit Creation logo" loading="lazy"><span>© 2026 Inkorbit Creation · <a href="inkorbit-privacy.html">Privacy</a></span></div>
 </div></footer>
 
 <script>

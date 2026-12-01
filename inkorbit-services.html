@@ -57,8 +57,8 @@ body.ready #ld{opacity:0;visibility:hidden}
 @media(hover:none){body,a,button{cursor:auto}#cu{display:none}}
 /* header */
 header.top{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:20px 32px}
-.brand{display:flex;align-items:center;gap:10px}
-.brand img{display:block;width:auto;height:36px;max-width:min(45vw,260px);object-fit:contain}
+.brand{display:inline-flex;align-items:center;flex:none;width:max-content;height:36px}
+.brand img{display:block;width:auto;height:36px;max-width:min(45vw,260px);object-fit:contain;object-position:left center}
 .hr{display:flex;align-items:center;gap:8px}
 .pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 20px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;transition:background .3s}
 .pg{background:#ffffff14;color:var(--txt);backdrop-filter:blur(10px)}
@@ -132,7 +132,8 @@ footer.ft .wrap{max-width:none;padding:0 52px}
 .nl button{width:50px;height:50px;border:0;border-radius:14px;background:none;color:var(--txt);font-size:24px;cursor:none;transition:background .3s}
 .nl button:hover{background:var(--grad)}
 .fb{display:flex;justify-content:space-between;align-items:center;margin-top:70px;color:var(--mut);font-size:12px}
-.fb img{height:34px}
+.fb img{display:block;width:auto;height:34px;max-width:180px;object-fit:contain;object-position:left center}
+.fb a{border-bottom:1px solid #ffffff40;transition:color .3s}.fb a:hover{color:var(--pink)}
 /* detail */
 #dt{position:fixed;inset:0;z-index:200;background:#05040A;overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .55s,visibility .55s}
 #dt.o{opacity:1;visibility:visible}
@@ -196,7 +197,7 @@ footer.ft .wrap{max-width:none;padding:0 52px}
     </form></div>
   </div>
   <iframe name="newsletterFrame" title="Newsletter subscription" style="display:none"></iframe>
-  <div class="fb"><img src="image/inkorbit-logo.png" alt="Inkorbit Creation logo" loading="lazy"><span>© 2026 Inkorbit Creation</span></div>
+  <div class="fb"><img src="image/inkorbit-logo.png" alt="Inkorbit Creation logo" loading="lazy"><span>© 2026 Inkorbit Creation · <a href="inkorbit-privacy.html">Privacy</a></span></div>
 </div></footer>
 <script>
 (()=>{const form=document.querySelector('.nl'),frame=document.querySelector('iframe[name="newsletterFrame"]');if(!form||!frame)return;const toast=document.createElement('div');toast.className='nl-toast';toast.setAttribute('role','status');toast.setAttribute('aria-live','polite');toast.textContent="You're on the list — thanks for subscribing!";document.body.append(toast);let waiting=false,timer;form.addEventListener('submit',()=>{waiting=true});frame.addEventListener('load',()=>{if(!waiting)return;waiting=false;form.reset();toast.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>toast.classList.remove('show'),4500)})})();
