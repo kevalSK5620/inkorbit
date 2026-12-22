@@ -176,7 +176,7 @@ footer.ft .wrap{max-width:none;padding:0 52px}
 
 </style>
 
-</head>
+<script>try{if(localStorage.ik)document.documentElement.classList.add('seen');localStorage.ik=1}catch(e){}</script><link rel="stylesheet" href="/site-fixes.css"></head>
 <body>
 <div id="ld"><img data-icon alt=""><div id="cnt">000<small style="font-size:.3em;opacity:.5">%</small></div></div>
 <div id="cu"><span id="cut"></span></div>
@@ -225,12 +225,12 @@ addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});addEventListener('t
 const wi0=(function(){let wi=0;function wrap(n){[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(s=>{if(!s)return;if(/^\s+$/.test(s)){f.appendChild(document.createTextNode(' '));return}const o=document.createElement('span');o.className='w';const i=document.createElement('span');i.textContent=s;i.style.setProperty('--i',wi++);o.appendChild(i);f.appendChild(o)});c.replaceWith(f)}else if(c.nodeName!=='BR')wrap(c)})}wrap($('h1'));})();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&document.body.classList.contains('ready')){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
 let pc=window.__inkSkip?100:0;const cnt=$('cnt');
-(function tick(){pc+=(100-pc)*.045+.4;if(pc>=99.5)pc=100;cnt.firstChild.nodeValue=String(Math.floor(pc)).padStart(3,'0');if(pc<100)setTimeout(tick,28);else setTimeout(()=>{document.body.classList.add('ready');setTimeout(()=>document.querySelectorAll('.fd,.sp').forEach(e=>io.observe(e)),250)},350)})();
+(function tick(){pc+=(100-pc)*.045+.4;if(pc>=99.5)pc=100;cnt.firstChild.nodeValue=String(Math.floor(pc)).padStart(3,'0');if(pc<100)setTimeout(tick,28);else setTimeout(()=>{document.body.classList.add('ready');setTimeout(()=>document.querySelectorAll('.fd,.sp').forEach(e=>io.observe(e)),250)},0)})();
 /* menu / cursor / pause */
 const mb=$('mb'),menu=$('menu'),cu=$('cu'),cut=$('cut');
 mb.onclick=e=>{e.preventDefault();menu.classList.toggle('o')};menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('o'));
 document.addEventListener('mouseover',e=>{const v=e.target.closest('[data-v]'),b=e.target.closest('.mg,.fc');cu.classList.toggle('v',!!v);cu.classList.toggle('b',!v&&!!b);cut.textContent=v?'VIEW':''});
 (function loop(){cx+=(mx-cx)*.17;cy+=(my-cy)*.17;cu.style.transform=`translate(${cx}px,${cy}px)`;requestAnimationFrame(loop)})();
 </script>
-</body>
+<a class="wa" href="https://wa.me/919726174887" target="_blank" rel="noopener">WhatsApp</a><script src="/site-fixes.js"></script></body>
 </html>

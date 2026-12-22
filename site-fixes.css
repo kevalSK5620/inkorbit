@@ -1,0 +1,9 @@
+html,body{max-width:100%;overflow-x:hidden;overflow-x:clip}main,main *{min-width:0}main canvas{max-width:100%!important}
+:root{--mut:#C4BFDA}
+header.top{background:#000b;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);padding-top:max(12px,env(safe-area-inset-top));padding-bottom:12px}
+html.seen #ld{display:none}
+#gd [data-service-art] canvas{filter:saturate(.65) brightness(.82)}
+.tun{height:320vh;margin-top:40px}
+.hcta{display:inline-block;margin:14px 0 0;padding:15px 28px;border-radius:999px;background:#F5F3FF;color:#05040A;font-weight:700}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:95;padding:13px 18px;border-radius:999px;background:#25D366;color:#04210f;font:700 14px Manrope,Arial,sans-serif;box-shadow:0 8px 24px #0008}
+@media(max-width:760px){header.top{padding-left:18px;padding-right:18px}.panel{height:calc(100svh - 290px);min-height:360px}}

@@ -30,6 +30,41 @@
       "source": "/inkorbit-privacy.html",
       "destination": "/privacy",
       "permanent": true
+    },
+    {
+      "source": "/services-branding.html",
+      "destination": "/services/branding",
+      "permanent": true
+    },
+    {
+      "source": "/services-web-design.html",
+      "destination": "/services/web-design",
+      "permanent": true
+    },
+    {
+      "source": "/services-ai-technology.html",
+      "destination": "/services/ai-technology",
+      "permanent": true
+    },
+    {
+      "source": "/services-erp-automation.html",
+      "destination": "/services/erp-automation",
+      "permanent": true
+    },
+    {
+      "source": "/services-social-media.html",
+      "destination": "/services/social-media",
+      "permanent": true
+    },
+    {
+      "source": "/services-video-production.html",
+      "destination": "/services/video-production",
+      "permanent": true
+    },
+    {
+      "source": "/services-performance-marketing.html",
+      "destination": "/services/performance-marketing",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -52,6 +87,34 @@
     {
       "source": "/privacy",
       "destination": "/inkorbit-privacy.html"
+    },
+    {
+      "source": "/services/branding",
+      "destination": "/services-branding.html"
+    },
+    {
+      "source": "/services/web-design",
+      "destination": "/services-web-design.html"
+    },
+    {
+      "source": "/services/ai-technology",
+      "destination": "/services-ai-technology.html"
+    },
+    {
+      "source": "/services/erp-automation",
+      "destination": "/services-erp-automation.html"
+    },
+    {
+      "source": "/services/social-media",
+      "destination": "/services-social-media.html"
+    },
+    {
+      "source": "/services/video-production",
+      "destination": "/services-video-production.html"
+    },
+    {
+      "source": "/services/performance-marketing",
+      "destination": "/services-performance-marketing.html"
     }
   ],
   "headers": [
