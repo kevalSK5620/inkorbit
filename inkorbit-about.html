@@ -229,7 +229,7 @@ body.ready .wm span{transform:none}
 .nl-toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.nl-toast{transition:none}.social-icon{transition:none}.social-link:hover .social-icon{transform:none}}
 </style>
-<script>try{if(localStorage.ik)document.documentElement.classList.add('seen');localStorage.ik=1}catch(e){}</script><link rel="stylesheet" href="/site-fixes.css"></head>
+</head>
 <body>
 <div id="ld"><img data-icon alt=""><div id="cnt">000<small style="font-size:.3em;opacity:.5">%</small></div></div>
 <div id="cu"></div>
@@ -400,8 +400,8 @@ const scs=[...document.querySelectorAll('.sc')].map(e=>({e,w:[...e.querySelector
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&document.body.classList.contains('ready')){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
 const observe=()=>document.querySelectorAll('.sp,.fd').forEach(e=>io.observe(e));
 /* h2 inside .sp that contain gt: inner words need own class — handled in wrap */
-let pc=document.documentElement.classList.contains('seen')?100:0;const cnt=$('cnt');
-(function tick(){pc+=(100-pc)*.04+.4;if(pc>=99.5)pc=100;cnt.firstChild.nodeValue=String(Math.floor(pc)).padStart(3,'0');if(pc<100)setTimeout(tick,28);else setTimeout(()=>{document.body.classList.add('ready');setTimeout(observe,300)},0)})();
+let pc=0;const cnt=$('cnt');
+(function tick(){pc+=(100-pc)*.04+.4;if(pc>=99.5)pc=100;cnt.firstChild.nodeValue=String(Math.floor(pc)).padStart(3,'0');if(pc<100)setTimeout(tick,28);else setTimeout(()=>{document.body.classList.add('ready');setTimeout(observe,300)},350)})();
 /* menu / cursor */
 const mb=$('mb'),menu=$('menu'),cu=$('cu');
 mb.onclick=e=>{e.preventDefault();menu.classList.toggle('o')};menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('o'));
@@ -514,5 +514,5 @@ const wd=$('world'),cds=[...document.querySelectorAll('.cdd')],g1=$('g1'),g2=$('
  if(!calm){stages.forEach(s=>{if(s.vis&&s.draw)s.draw(t)});if(ap.vis)drawAp(t);if(dc.vis)drawDots(t)}
  requestAnimationFrame(loop)})(0);
 </script>
-<a class="wa" href="https://wa.me/919726174887" target="_blank" rel="noopener">WhatsApp</a><script src="/site-fixes.js"></script></body>
+</body>
 </html>

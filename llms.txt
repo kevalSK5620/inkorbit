@@ -12,16 +12,6 @@ Use “Inkorbit Creation” as the company name and https://www.inkorbitcreation
 - [About](https://www.inkorbitcreation.com/about): Studio background and approach.
 - [Contact](https://www.inkorbitcreation.com/contact): Project inquiries and contact options.
 
-## Service pages
-
-- [Brand & Creative](https://www.inkorbitcreation.com/services/branding)
-- [Website & Digital](https://www.inkorbitcreation.com/services/web-design)
-- [AI & Technology](https://www.inkorbitcreation.com/services/ai-technology)
-- [Business Automation & ERP](https://www.inkorbitcreation.com/services/erp-automation)
-- [Social Media & Content](https://www.inkorbitcreation.com/services/social-media)
-- [Video & AI Production](https://www.inkorbitcreation.com/services/video-production)
-- [Performance Marketing](https://www.inkorbitcreation.com/services/performance-marketing)
-
 ## Services
 
 - Brand strategy and identity: naming, logo design, visual identity, brand guidelines, and campaign creative.

@@ -164,7 +164,7 @@ footer.ft .wrap{max-width:none;padding:0 52px}
 .nl-toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.nl-toast{transition:none}.social-icon{transition:none}.social-link:hover .social-icon{transform:none}}
 </style>
-<script>try{if(localStorage.ik)document.documentElement.classList.add('seen');localStorage.ik=1}catch(e){}</script><link rel="stylesheet" href="/site-fixes.css"></head>
+</head>
 <body>
 <div id="ld"><span id="c1">0</span><span id="c2">00</span></div>
 <canvas id="bg"></canvas><div id="cu"><span id="cut"></span></div>
@@ -185,7 +185,7 @@ footer.ft .wrap{max-width:none;padding:0 52px}
 <section class="gv" id="gv"></section>
 <section class="lv" id="lv"></section>
 <section class="ct" id="contact"><h2 class="sp" id="h2c">Have an idea?<br><span class="gt">Let's make it matter.</span></h2><div style="display:flex;flex-direction:column;gap:18px;max-width:340px"><p style="color:#d2cde6;line-height:1.6;font-size:15px">Let's turn it into something people can see, feel, use, and remember.</p><a class="btn" href="mailto:hello@inkorbitcreation.com" data-c="v">Start a project <i></i></a></div></section>
-<nav aria-label="Service pages" style="display:flex;flex-wrap:wrap;gap:12px 24px;padding:40px 20px"><a href="/services/branding">Brand &amp; Creative</a><a href="/services/web-design">Website &amp; Digital</a><a href="/services/ai-technology">AI &amp; Technology</a><a href="/services/erp-automation">Business Automation &amp; ERP</a><a href="/services/social-media">Social Media &amp; Content</a><a href="/services/video-production">Video &amp; AI Production</a><a href="/services/performance-marketing">Performance Marketing</a></nav></main>
+</main>
 <footer class="ft"><div class="wrap">
   <div class="fg">
     <div><div class="lbl">Inkorbit Creation</div><span>Creative thinking. Digital craft.<br>Meaningful experiences.</span></div>
@@ -238,9 +238,9 @@ $('lv').innerHTML=SV.map((s,i)=>`<div class="lr" data-i="${i}" data-c="v"><h3>${
 let wi=0;function wrap(n,cls){[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(s=>{if(!s)return;if(/^\s+$/.test(s)){f.appendChild(document.createTextNode(' '));return}const o=document.createElement('span');o.className='w';const i=document.createElement('span');i.textContent=s;i.style.setProperty('--i',wi++);if(cls)i.className=cls;o.appendChild(i);f.appendChild(o)});c.replaceWith(f)}else if(c.nodeName!=='BR')wrap(c,c.classList&&c.classList.contains('gt')?'gt':cls)})}
 ['h1','h2c'].forEach(id=>{wi=0;wrap($(id),'')});
 /* loader */
-let pc=document.documentElement.classList.contains('seen')?100:0;const c1=$('c1'),c2=$('c2');
+let pc=0;const c1=$('c1'),c2=$('c2');
 (function tick(){pc+=(100-pc)*.05+.35;if(pc>=99.5)pc=100;const s=String(Math.floor(pc)).padStart(3,'0');c1.textContent=s.slice(0,-2).replace(/^0+(?=\d)/,'')||'0';c2.textContent=s.slice(-2);
- if(pc<100)setTimeout(tick,28);else setTimeout(()=>{document.body.classList.add('ready');setTimeout(()=>{document.querySelectorAll('.cw,.ct h2').forEach(e=>io.observe(e));$('h2c').classList.add('sp')},300)},0)})();
+ if(pc<100)setTimeout(tick,28);else setTimeout(()=>{document.body.classList.add('ready');setTimeout(()=>{document.querySelectorAll('.cw,.ct h2').forEach(e=>io.observe(e));$('h2c').classList.add('sp')},300)},350)})();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.cw').forEach(e=>{e.classList.add('fd')});
 /* cursor */
@@ -344,5 +344,5 @@ dcv.addEventListener('mousemove',e=>{const r=dcv.getBoundingClientRect();dtx=((e
  else cards.forEach(c=>{c.el.style.transform=innerWidth>900?`translate3d(0,${(c.base-mid)*c.sp}px,0)`:'';c.px+=(c.tx-c.px)*.08;c.py+=(c.ty-c.py)*.08;if(c.vis&&!calm)paint(c.i,c.cv,t,c.px,c.py)});
  requestAnimationFrame(loop)})(0);
 </script>
-<a class="wa" href="https://wa.me/919726174887" target="_blank" rel="noopener">WhatsApp</a><script src="/site-fixes.js"></script></body>
+</body>
 </html>
